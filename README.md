@@ -1,5 +1,4 @@
 # Ex.06-BMI-calculator-using-React
-# Ex06 BMI Calculator
 ## Date: 
 
 ## AIM
