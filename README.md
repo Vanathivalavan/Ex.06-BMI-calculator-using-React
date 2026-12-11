@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="スクリーンショット 2026-12-11 202243" src="https://github.com/user-attachments/assets/3545977c-9730-45f6-99fa-80c8cfb300d6" /># Ex.06-BMI-calculator-using-React
+# Ex.06-BMI-calculator-using-React
 ## Date: 08.12.2026
 
 ## AIM
@@ -417,7 +417,7 @@ footer p {
 <img width="1920" height="1080" alt="bmi1" src="https://github.com/user-attachments/assets/88e80279-f97a-44c9-ac70-2693bb0039c7" />
 
 
-![Uploading bmi2.png…]()
+<img width="1920" height="1080" alt="bmi2" src="https://github.com/user-attachments/assets/0d12c4d4-9a60-4e85-9df6-890a2ab7722b" />
 
 
 ## RESULT
